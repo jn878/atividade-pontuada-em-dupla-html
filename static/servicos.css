@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body-index {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center auto;
+    align-items: center auto;
+    height: 100vh;
+    color: #000000;
+}
+
+
+h1 {
+    color: rgb(146, 191, 243);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    font-size: 30px;
+    margin: 50px;
+    text-decoration: overline;
+}
+h2 {
+    color: rgb(255, 255, 255);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    font-size: 15px;
+    margin: 2px;
+
+
+
+
+
+}
+body {
+    background-image: url(../static/img/backgroundgeral.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "comic sans";
+    font-size: 20px;
+    color: black
+}
+
+
+img {
+    position: left;
+    size: 5px auto;
+
+}
+
+
+
+/* Remove margens padrão da página */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Barra superior */
+header {
+    background-color: #164974; /* Azul escuro combinando com a logo */
+    padding: 15px 30px;
+}
+
+/* Alinha os links lado a lado */
+nav {
+    display: flex;
+    gap: 25px; /* Espaço entre os links */
+    align-items: center;
+}
+
+/* Estilo dos textos dos links */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #0904ff; /* Amarelo da logo ao passar o mouse */
+}
+
+
+
+
