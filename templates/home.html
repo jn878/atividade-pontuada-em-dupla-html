@@ -1,19 +1,40 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagina inicial</title>
+    <title>Home - Teia Digital</title>
     <link rel="stylesheet" href="../static/home.css">
 </head>
-<body class="body-index">
+<body class="body-home">
     <header>
-    <nav>
-        <a href="/">Home</a>
-        <a href="/sobre nós">Serviços</a>
-        <a href="/serviçõs e soluções">Nossos Parceiros</a>
-        <a href="/sobre">Sobre</a>
-    </nav>
-</header>
+        <nav>
+            <a href="/" class="nav-logo-link">
+                <img src="../static/img/logo.png" alt="Logo Teia Digital" class="nav-logo">
+            </a>
+            <a href="/" class="ativo">Home</a>
+            <a href="/sobre">Sobre</a>
+            <a href="/servicos">Serviços</a>
+            <a href="/equipe">Equipe</a>
+            <a href="/contato">Contato</a>
+            <a href="/portifolio">Portfólio</a>
+            <a href="/blog">Blog</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card-home">
+            <img src="../static/img/home.jpeg" alt="Tecnologia Teia Digital" class="banner-img">
+            <div class="logo-container">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo Teia Digital" class="logo">
+            </div>
+            <p>Soluções digitais sob medida, websites e automação para impulsionar o seu negócio.</p>
+            <a href="/servicos" class="btn-azul">Conheça Nossos Serviços</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TEIA DIGITAL. Todos os direitos reservados.</p>
+    </footer>
 </body>
 </html>

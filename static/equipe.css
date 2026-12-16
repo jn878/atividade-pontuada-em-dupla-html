@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body.body-equipe {
+    background-color: #0b2d4b;
+    background-image: url("img/backgroundgeral.jpeg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Barra superior com a Logo + Links */
+header {
+    background-color: #164974;
+    padding: 12px 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Logo na barra de navegação */
+.nav-logo-link {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 8px;
+    margin-right: 12px;
+    transition: transform 0.2s;
+}
+
+.nav-logo-link:hover {
+    transform: scale(1.05);
+}
+
+.nav-logo {
+    height: 36px;
+    width: auto;
+    display: block;
+}
+
+nav a:not(.nav-logo-link) {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav a:not(.nav-logo-link):hover,
+nav a.ativo {
+    color: #ffcc00;
+}
+
+/* Container principal */
+main {
+    max-width: 980px;
+    width: 90%;
+    margin: 40px auto;
+    flex: 1;
+}
+
+/* Banner de destaque (Hero) */
+.hero {
+    background: linear-gradient(135deg, rgba(22, 73, 116, 0.94), rgba(11, 45, 75, 0.96));
+    color: #ffffff;
+    padding: 36px 35px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    margin-bottom: 35px;
+    border: 1px solid rgba(146, 191, 243, 0.35);
+}
+
+/* Imagem ajustada dentro do banner */
+.banner-img {
+    width: 100%;
+    max-width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    display: block;
+}
+
+.hero h1 {
+    color: #92bff3;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #f1f5f9;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Grade dos membros da equipe */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0.96);
+    border-top: 5px solid #164974;
+    border-radius: 14px;
+    padding: 34px 28px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(22, 73, 116, 0.35);
+}
+
+/* Avatar circular com iniciais */
+.avatar {
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #164974, #0071f1);
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 12px rgba(0, 113, 241, 0.3);
+    border: 3px solid #dbeafe;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1e40af;
+    font-size: 12.5px;
+    font-weight: bold;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    color: #164974;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #1e293b;
+    font-size: 15.5px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Tags de especialidades */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    list-style: none;
+    width: 100%;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+    margin-top: auto;
+}
+
+.skills li {
+    background-color: #f1f5f9;
+    color: #0f172a;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 6px;
+}
+
+/* Seção de chamada para ação (CTA) */
+.cta-box {
+    background-color: rgba(22, 73, 116, 0.94);
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 25px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(146, 191, 243, 0.3);
+}
+
+.cta-box h2 {
+    color: #92bff3;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.cta-box p {
+    color: #e2e8f0;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.btn-azul {
+    display: inline-block;
+    background-color: #0071f1;
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn-azul:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Rodapé */
+footer {
+    background-color: #164974;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+    margin-top: auto;
+}

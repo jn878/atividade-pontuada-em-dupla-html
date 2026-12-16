@@ -5,74 +5,108 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-
-body-index {
-    background-color: #f0f2f5;
-    display: flex;
-    justify-content: center auto;
-    align-items: center auto;
-    height: 100vh;
-    color: #333;
-}
-
-
-h1 {
-    color: rgb(0, 113, 241);
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    text-align: center;
-    font-size: 30px;
-    margin: 50px;
-    text-decoration: overline;
-}
-h2 {
-    color: rgb(0, 143, 238);
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    text-align: center;
-    font-size: 15px;
-    margin: 2px;
-
-
-}
-body {
-    background-image: url(../static/img/Gemini_Generated_Image_2b32419c39b08f2a.jpeg);
+body.body-home {
+    background-color: #0b2d4b;
+    background-image: url("img/backgroundgeral.jpeg");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    font-family: "comic sans";
-    font-size: 20px;
-    color: black
-}
-
-/* Remove margens padrão da página */
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /* Barra superior */
 header {
-    background-color: #164974; /* Azul escuro combinando com a logo */
-    padding: 15px 30px;
+    background-color: #164974;
+    padding: 16px 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
 
-/* Alinha os links lado a lado */
 nav {
     display: flex;
-    gap: 25px; /* Espaço entre os links */
+    gap: 28px;
     align-items: center;
+    justify-content: center;
 }
 
-/* Estilo dos textos dos links */
 nav a {
     color: #ffffff;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 600;
     font-size: 16px;
 }
 
-nav a:hover {
-    color: #0904ff; /* Amarelo da logo ao passar o mouse */
+nav a:hover,
+nav a.ativo {
+    color: #ffcc00;
 }
 
+/* Cartão central da Home */
+main {
+    max-width: 650px;
+    width: 90%;
+    margin: auto;
+    padding: 40px 0;
+}
 
+.card-home {
+    background-color: #ffffff;
+    border-top: 6px solid #164974;
+    border-radius: 16px;
+    padding: 45px 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.card-home p {
+    color: #334155;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+.btn-azul {
+    display: inline-block;
+    background-color: #0071f1;
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.btn-azul:hover {
+    background-color: #0056b3;
+}
+
+/* Rodapé */
+footer {
+    background-color: #164974;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
+
+/* Ajusta a imagem para não sair de dentro do cartão */
+img,
+.banner-img {
+    max-width: 100%;
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: block;
+}
